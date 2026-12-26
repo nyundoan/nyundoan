@@ -1,6 +1,6 @@
 <p align="center">
   <sub>
-    [ Mục tiêu: DV engineer - Ước mơ: Hokage]
+    [ Aim: DV engineer]
   </sub>
 </p>
 
@@ -25,7 +25,6 @@
   <a href="https://github.com/nyundoan">GitHub</a> •
   <a href="https://www.youtube.com/@nyundoan">YouTube</a> •
   <a href="https://www.linkedin.com/in/nyundoan">LinkedIn</a> •
-  <a href="https://www.tiktok.com/@nyundoan">TikTok</a> •
   <a href="https://www.facebook.com/nyundoan">Facebook</a>
 
 </p>
@@ -39,8 +38,6 @@ Currently focusing on:
 - UVM methodology
 - Linux / Vim 
 
-Outside of that, I’m on my way to becoming Hokage — still practicing my ninjutsu.  
-I also enjoy playing the flute, so I don’t mind contributing to the “entertainment team”.
 
 
 ### PROJECT SUMMARY
